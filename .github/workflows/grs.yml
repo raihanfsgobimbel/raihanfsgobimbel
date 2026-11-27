@@ -27,13 +27,14 @@ jobs:
       # =========================
       # TOP LANGUAGES CARD
       # =========================
+      # github-readme-stats only counts owned repos; this aggregates the repos
+      # actually contributed to (commits + pull requests).
       - name: Generate top languages card
-        uses: readme-tools/github-readme-stats-action@v1
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8
-          path: profile/top-langs.svg
-          token: ${{ secrets.GH_PAT }}
+        run: node scripts/top-langs.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GH_PAT }}
+          GITHUB_LOGIN: ${{ github.repository_owner }}
+          OUT: profile/top-langs.svg
 
       # =========================
       # COMMIT & PUSH
