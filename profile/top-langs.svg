@@ -1,6 +1,6 @@
 <svg width="470" height="286" viewBox="0 0 470 286" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="tl-title">
   <title id="tl-title">Top languages across contributed repositories</title>
-  <desc>TypeScript 90.32%, Go 9.39%, JavaScript 0.15%, Dockerfile 0.09%, Go Template 0.04%, CSS 0.01%, HTML 0.00%, Shell 0.00%</desc>
+  <desc>TypeScript 90.16%, Go 9.31%, Rust 0.24%, JavaScript 0.15%, Dockerfile 0.09%, Go Template 0.04%, CSS 0.01%, Shell 0.01%</desc>
   <style>
     .header { font: 600 18px 'Segoe UI', Ubuntu, sans-serif; fill: #2f80ed; }
     .sub { font: normal 12px 'Segoe UI', Ubuntu, sans-serif; fill: #8b949e; }
@@ -11,35 +11,35 @@
   <text x="25" y="30" class="header">Most Used Languages</text>
   <text x="25" y="48" class="sub">across repositories you contributed to</text>
       <text x="25" y="75" class="lang">TypeScript</text>
-      <text x="445" y="75" class="pct" text-anchor="end">90.32%</text>
+      <text x="445" y="75" class="pct" text-anchor="end">90.16%</text>
       <rect x="25" y="79" width="420" height="6" rx="3" fill="#e8e8e8"/>
-      <rect x="25" y="79" width="379.3" height="6" rx="3" fill="#3178c6"/>
+      <rect x="25" y="79" width="378.7" height="6" rx="3" fill="#3178c6"/>
       <text x="25" y="101" class="lang">Go</text>
-      <text x="445" y="101" class="pct" text-anchor="end">9.39%</text>
+      <text x="445" y="101" class="pct" text-anchor="end">9.31%</text>
       <rect x="25" y="105" width="420" height="6" rx="3" fill="#e8e8e8"/>
-      <rect x="25" y="105" width="39.5" height="6" rx="3" fill="#00ADD8"/>
-      <text x="25" y="127" class="lang">JavaScript</text>
-      <text x="445" y="127" class="pct" text-anchor="end">0.15%</text>
+      <rect x="25" y="105" width="39.1" height="6" rx="3" fill="#00ADD8"/>
+      <text x="25" y="127" class="lang">Rust</text>
+      <text x="445" y="127" class="pct" text-anchor="end">0.24%</text>
       <rect x="25" y="131" width="420" height="6" rx="3" fill="#e8e8e8"/>
-      <rect x="25" y="131" width="2.0" height="6" rx="3" fill="#f1e05a"/>
-      <text x="25" y="153" class="lang">Dockerfile</text>
-      <text x="445" y="153" class="pct" text-anchor="end">0.09%</text>
+      <rect x="25" y="131" width="2.0" height="6" rx="3" fill="#dea584"/>
+      <text x="25" y="153" class="lang">JavaScript</text>
+      <text x="445" y="153" class="pct" text-anchor="end">0.15%</text>
       <rect x="25" y="157" width="420" height="6" rx="3" fill="#e8e8e8"/>
-      <rect x="25" y="157" width="2.0" height="6" rx="3" fill="#384d54"/>
-      <text x="25" y="179" class="lang">Go Template</text>
-      <text x="445" y="179" class="pct" text-anchor="end">0.04%</text>
+      <rect x="25" y="157" width="2.0" height="6" rx="3" fill="#f1e05a"/>
+      <text x="25" y="179" class="lang">Dockerfile</text>
+      <text x="445" y="179" class="pct" text-anchor="end">0.09%</text>
       <rect x="25" y="183" width="420" height="6" rx="3" fill="#e8e8e8"/>
-      <rect x="25" y="183" width="2.0" height="6" rx="3" fill="#00ADD8"/>
-      <text x="25" y="205" class="lang">CSS</text>
-      <text x="445" y="205" class="pct" text-anchor="end">0.01%</text>
+      <rect x="25" y="183" width="2.0" height="6" rx="3" fill="#384d54"/>
+      <text x="25" y="205" class="lang">Go Template</text>
+      <text x="445" y="205" class="pct" text-anchor="end">0.04%</text>
       <rect x="25" y="209" width="420" height="6" rx="3" fill="#e8e8e8"/>
-      <rect x="25" y="209" width="2.0" height="6" rx="3" fill="#663399"/>
-      <text x="25" y="231" class="lang">HTML</text>
-      <text x="445" y="231" class="pct" text-anchor="end">0.00%</text>
+      <rect x="25" y="209" width="2.0" height="6" rx="3" fill="#00ADD8"/>
+      <text x="25" y="231" class="lang">CSS</text>
+      <text x="445" y="231" class="pct" text-anchor="end">0.01%</text>
       <rect x="25" y="235" width="420" height="6" rx="3" fill="#e8e8e8"/>
-      <rect x="25" y="235" width="2.0" height="6" rx="3" fill="#e34c26"/>
+      <rect x="25" y="235" width="2.0" height="6" rx="3" fill="#663399"/>
       <text x="25" y="257" class="lang">Shell</text>
-      <text x="445" y="257" class="pct" text-anchor="end">0.00%</text>
+      <text x="445" y="257" class="pct" text-anchor="end">0.01%</text>
       <rect x="25" y="261" width="420" height="6" rx="3" fill="#e8e8e8"/>
       <rect x="25" y="261" width="2.0" height="6" rx="3" fill="#89e051"/>
 </svg>
