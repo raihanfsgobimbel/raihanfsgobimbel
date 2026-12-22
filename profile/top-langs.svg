@@ -1,6 +1,6 @@
 <svg width="470" height="286" viewBox="0 0 470 286" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="tl-title">
   <title id="tl-title">Top languages across contributed repositories</title>
-  <desc>TypeScript 83.66%, Go 15.25%, Rust 0.37%, Python 0.23%, Kotlin 0.20%, JavaScript 0.13%, Dockerfile 0.09%, C++ 0.07%</desc>
+  <desc>TypeScript 83.64%, Go 15.26%, Rust 0.37%, Python 0.23%, Kotlin 0.20%, JavaScript 0.13%, Dockerfile 0.10%, C++ 0.07%</desc>
   <style>
     .header { font: 600 18px 'Segoe UI', Ubuntu, sans-serif; fill: #2f80ed; }
     .sub { font: normal 12px 'Segoe UI', Ubuntu, sans-serif; fill: #8b949e; }
@@ -11,13 +11,13 @@
   <text x="25" y="30" class="header">Most Used Languages</text>
   <text x="25" y="48" class="sub">across repositories you contributed to</text>
       <text x="25" y="75" class="lang">TypeScript</text>
-      <text x="445" y="75" class="pct" text-anchor="end">83.66%</text>
+      <text x="445" y="75" class="pct" text-anchor="end">83.64%</text>
       <rect x="25" y="79" width="420" height="6" rx="3" fill="#e8e8e8"/>
-      <rect x="25" y="79" width="351.4" height="6" rx="3" fill="#3178c6"/>
+      <rect x="25" y="79" width="351.3" height="6" rx="3" fill="#3178c6"/>
       <text x="25" y="101" class="lang">Go</text>
-      <text x="445" y="101" class="pct" text-anchor="end">15.25%</text>
+      <text x="445" y="101" class="pct" text-anchor="end">15.26%</text>
       <rect x="25" y="105" width="420" height="6" rx="3" fill="#e8e8e8"/>
-      <rect x="25" y="105" width="64.0" height="6" rx="3" fill="#00ADD8"/>
+      <rect x="25" y="105" width="64.1" height="6" rx="3" fill="#00ADD8"/>
       <text x="25" y="127" class="lang">Rust</text>
       <text x="445" y="127" class="pct" text-anchor="end">0.37%</text>
       <rect x="25" y="131" width="420" height="6" rx="3" fill="#e8e8e8"/>
@@ -35,7 +35,7 @@
       <rect x="25" y="209" width="420" height="6" rx="3" fill="#e8e8e8"/>
       <rect x="25" y="209" width="2.0" height="6" rx="3" fill="#f1e05a"/>
       <text x="25" y="231" class="lang">Dockerfile</text>
-      <text x="445" y="231" class="pct" text-anchor="end">0.09%</text>
+      <text x="445" y="231" class="pct" text-anchor="end">0.10%</text>
       <rect x="25" y="235" width="420" height="6" rx="3" fill="#e8e8e8"/>
       <rect x="25" y="235" width="2.0" height="6" rx="3" fill="#384d54"/>
       <text x="25" y="257" class="lang">C++</text>
